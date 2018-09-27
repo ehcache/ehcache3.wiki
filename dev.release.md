@@ -8,8 +8,8 @@ There are three main tasks:
 
 Two Github repositories are involved:
 
-* https://github.com/ehcache/ehcache3[Ehcache source code]
-* https://github.com/ehcache/ehcache.org-site[Ehcache website source code]
+* [Ehcache source code](https://github.com/ehcache/ehcache3)
+* [Ehcache website source code](https://github.com/ehcache/ehcache.org-site)
 
 Your first task is to clone them if it's not already the case. One aside the other is the easiest.
 
@@ -18,8 +18,8 @@ Your first task is to clone them if it's not already the case. One aside the oth
 
 Required credentials:
 
-* Credentials to close a staging Ehcache release on the https://oss.sonatype.org[Sonatype OSS Nexus]
-* Ability to launch a build on http://jenkins.terracotta.eur.ad.sag[Terracotta Jenkins]
+* Credentials to close a staging Ehcache release on the [Sonatype OSS Nexus](https://oss.sonatype.org)
+* Ability to launch a build on [Terracotta Jenkins](http://jenkins.terracotta.eur.ad.sag)
 * Push rights on `ehcache3.git`
 
 We are now ready to start.
