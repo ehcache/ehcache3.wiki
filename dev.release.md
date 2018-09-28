@@ -24,4 +24,6 @@ Required credentials:
 
 We are now ready to start.
 
-... TBD
+Ehcache uses a standard version scheme: `major.minor.patch`. There are 2 kinds of deliveries, the `major.minor` one and the `patch` one. The later being a bit simpler. Mostly because of the website.
+
+A wizard will guide you through the full delivery. Just launch `./gradlew release` at the root of the Ehcache source directory.
