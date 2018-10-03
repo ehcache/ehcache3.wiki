@@ -2,21 +2,25 @@
 
 This page explains how to perform an Ehcache deployment.
 
-There are three main tasks: 
+There are five main tasks: 
 
 1. Deploy to Maven central
 2. Create the Github release
 3. Deploy the website
+4. Deploy docker images
+5. Upgrade the samples
 
-Two Github repositories are involved:
+Three Github repositories are involved:
 
 * [Ehcache source code](https://github.com/ehcache/ehcache3)
 * [Ehcache website source code](https://github.com/ehcache/ehcache.org-site)
+* [Ehcache samples source code](https://github.com/ehcache/ehcache3-samples)
 
 Your first task is to clone them if it's not already the case. One aside the other is the easiest.
 
     git clone git@github.com:ehcache/ehcache3.git
-    git clone https://github.com/ehcache/ehcache.org-site
+    git clone git@github.com:ehcache/ehcache.org-site.git
+    git clone git@github.com:ehcache/ehcache3-samples.git
 
 Required credentials:
 
