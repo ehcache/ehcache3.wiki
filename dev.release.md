@@ -27,7 +27,7 @@ Your first task is to clone them if it's not already the case. One aside the oth
 Required credentials:
 
 * Credentials to close a staging Ehcache release on the [Sonatype OSS Nexus](https://oss.sonatype.org)
-* Ability to launch a build on [Terracotta Jenkins](http://jenkins.terracotta.eur.ad.sag)
+* Ability to launch a build on the Terracotta Internal Jenkins
 * Push rights on `ehcache3.git` and `docker.git`
 * Admin of docker hub [enterprise](https://hub.docker.com/r/terracotta/)
 
